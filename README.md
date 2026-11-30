@@ -1,5 +1,4 @@
-## Hi there 👋 KHAMAGHANI 🙏https://github.com/tanmay-rathore/tanmay-rathore/blob/main/README.md
-
+## Hi there 👋 KHAMAGHANI 🙏
 I am [TANMAY RATHORE](https://www.instagram.com/kokilltsr) ,I am a student living in India .
 
 I am pursuing DEGREE in COMPUTER SCIENCE 💻 from VITB.
